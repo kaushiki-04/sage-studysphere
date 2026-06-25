@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="logo.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAGE Study Sphere</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+    <h1>🎓 SAGE Study Sphere</h1>
+    <p>Select Year → Session → Subject</p>
+    <p>"Study Smart, Score Better"</p>
+    <p>One Stop For Preparation</p>
+</header>
+
+<!-- Navbar -->
+<nav>
+    <a href="#">Computer Science Engineering</a>
+</nav>
+
+<!-- Main Container -->
+<main class="container">
+
+    <!-- Main Card -->
+    <section class="card">
+        <h2>Choose Paper Year</h2>
+
+        <!-- Batch Buttons -->
+        <div class="btn-group">
+              <button onclick="showYear('2025-26')">2025-26</button>
+            <button onclick="showYear('2024-25')">2024-25</button>
+           
+        </div>
+
+        <!-- Dynamic Sections -->
+        <div id="semesterBox" class="dynamic-box"></div>
+        <div id="subjectBox" class="dynamic-box"></div>
+        <div id="pdfOptions" class="dynamic-box"></div>
+       </section>
+</main>
+<!-- Footer -->
+<footer>
+    <p>Made For Sageians ✨ | SAGE Study Sphere © 2026</p>
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
